@@ -1,0 +1,24 @@
+/* 1-styles.css */
+
+h2 a {
+    position: relative;
+    text-decoration: none;
+    color: red;
+}
+
+/* Alt xətt üçün ::after */
+h2 a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;               /* alt xətt hündürlüyü */
+    width: 0;                  /* default gizli */
+    background-color: red;
+    transition: width 0.5s ease; /* yavaş açılma */
+}
+
+/* Hover zamanı alt xətt açılır */
+h2 a:hover::after {
+    width: 100%;               /* alt xətt tam görünür */
+}

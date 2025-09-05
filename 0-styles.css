@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+    padding: 0;
+}
+
+li {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 250px;        /* eni böyüdülmüş qutu */
+    height: 380px;       /* hündürlüyü böyüdülmüş qutu */
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    padding-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    background: #fff;
+}
+
+/* sprite ikon üçün ümumi stil */
+.icon {
+    display: block;
+    margin: 40px auto 0;    /* yazının altında ortalanır */
+    width: 180px;           /* ikonun eni */
+    height: 220px;          /* ikonun hündürlüyü */
+    background-image: url("0-sprite.png");
+    background-repeat: no-repeat;
+    background-size: 540px auto; /* böyüdülmüş sprite ölçüsü (3 ikon yan-yana olduqda) */
+}
+
+/* ikonların dəqiq mövqeləri */
+.i-html {
+    background-position: 0 0;
+}
+
+.i-css {
+    background-position: -180px 0;
+}
+
+.i-js {
+    background-position: -360px 0;
+}
